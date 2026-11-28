@@ -8,8 +8,9 @@ rest it. Camera, movement, menus, rocket launchers and vehicles stay Arma's.
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **1.9.6** – new: an optional deadzone while
-aiming, off by default. All changes: [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
+as Bodycam Reforger); players download it automatically. Version **2.0.0** – new: edge blur and quieter voices under
+fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner. All changes:
+[Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
 
@@ -33,10 +34,21 @@ aiming, off by default. All changes: [Workshop change log](https://reforger.arma
 - Aiming uses up arm stamina: fastest standing, slower crouched, prone, rested on cover, slowest lying on a rested bipod.
   Only a bipod that really rests on something counts.
 - Under 60 % the weapon swings with your breath – less crouched, prone or rested. Off the sights your arms recover,
-  twice as fast in low or high ready.
+  twice as fast in low, high or close ready.
 - **Hold breath** – `Shift` (controller: hold `A`) while aiming: after 0.6 s the aim stands still, as long as your arms
   allow (6 s fresh, 2.4 s tired) or until you fire.
+- **Wounded arms** tire faster and hold the breath shorter – from Arma's own arm damage, tourniquets included: an arm at
+  70 % health → 1.2× as fast, a tourniquet → 2.4×. Healing takes it back. Arma's health and medical stay untouched.
+- **A heavy load** tires the arms a little faster: nothing up to 12 kg, at most 1.4× (a standard rifleman ≈ 1.1×).
 - A small arm stamina bar bottom left (not your sprint stamina), hidden when full. Admins can turn it off.
+
+## Under fire
+
+- Bullets passing close to your head blur the edges of your view for a few seconds – the closer and the more, the
+  stronger; the centre stays sharp. Behind cover a shot counts less; your own shots and shots from behind don't count.
+- Voice chat and radio get quieter, up to 30 % under the heaviest fire; whoever leads the fight hears the team better.
+  Gunfire, footsteps and every other sound stay as loud – nobody hears the enemy better.
+- Only your own picture and sound change: aim, bullets and recoil stay, nothing goes over the network.
 
 ## Attachments – pros and cons
 
@@ -51,14 +63,16 @@ aiming, off by default. All changes: [Workshop change log](https://reforger.arma
 |---|---|---|---|
 | **High ready** | `Ctrl + Mouse 5` | `RB + R3` | muzzle up in front of the chest |
 | **Low ready** | `Ctrl + Mouse 4` | `RB + L3` | Arma's own lowered weapon |
+| **Close ready** | `Ctrl + C` | `RB + D-pad right` | pulled in at the chest, muzzle down – for indoors |
 | **Blind fire over the head** | `Ctrl + X` | `RB + Y` | lean to fire round the left or right corner |
-| **Blind fire round the corner** | `Shift + Mouse 5` | `RB + D-pad left` | across the body round the left corner |
+| **Blind fire round the corner** | `Shift + Mouse 5` | `RB + D-pad left` | across the body round the left corner; your view turns along |
 | **Point shooting** | `Ctrl + Middle mouse` | `RB + A` | canted at the hip for quick close shots |
 | **Canted carry** | `Alt + Middle mouse` | `RB + View` | tilted low in view, to walk with |
 | **Canting** | `Alt + Mouse 5` / `Alt + Mouse 4` | `RB + X` / `RB + B` | tilts the weapon 30° left / right |
 
 Combine them: lean in any pose, cant + lean the same way reaches further out; the cant keys pick the side for point
-shooting and the canted carry. Aiming ends any pose. The support hand stays on its grip.
+shooting and the canted carry. Aiming ends any pose. The support hand stays on its grip. In high and close ready the
+trigger brings the weapon up first and holds the shot.
 
 ## Controls
 
@@ -67,10 +81,16 @@ shooting and the canted carry. Aiming ends any pose. The support hand stays on i
 Every key has a keyboard and a controller default (`RB` is the modifier). Each player rebinds everything in
 **Settings → Controls → "Hands On - Keys"** – no admin rights needed.
 
-**Deadzone** (optional, off by default) – below the keys each player can turn it on. Aimed through iron sights,
-red dots and holo sights, small mouse moves then move the weapon in the picture and only a bigger one turns the view:
-up to 2° sideways and 0.6° up and down by default, both adjustable. Only your own view changes – the bullets still go
-where the sight points, and other players see nothing different. Scopes and the hip are unchanged.
+Below the keys each player turns four things on or off:
+
+- **Deadzone** (off by default) – aimed through iron sights, red dots and holo sights, small mouse moves move the weapon
+  in the picture and only a bigger one turns the view: up to 2° sideways and 0.6° up and down by default, both
+  adjustable. Scopes and the hip are unchanged.
+- **Edge blur under fire** and **Voices quieter under fire** (on by default).
+- **Blind fire round the corner: turn the view** (on by default).
+
+Only your own view and sound change – the bullets still go where the sight points, and other players see nothing
+different.
 
 ## Server settings – admins only
 
@@ -81,20 +101,22 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 - Every setting explains what it does and its default. 0 % switches a feature off.
 - Recoil preset Light / Medium / Heavy (Medium = Arma's recoil, Light 30 % less, Heavy 30 % more), or kick and climb per
   weapon class. "Hands On recoil" Off = Arma's plain recoil.
-- Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction and more.
+- Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
+  under fire, wounded arms, carried load and more.
 - Blind fire can be switched off; every pose can be moved for everyone.
-- Saved on the server, kept after a restart, sent to every player – late joiners included.
+- Saved on the server, kept after a restart, sent to every player – late joiners included. A cut-off save or an
+  oversized file keeps every value it can read, and the log says what was skipped.
 
 ## Multiplayer
 
 - Hit registration stays Arma's: bullets leave where your barrel points, also in blind fire. Tested on a dedicated
   server with two players: server and client agree on every shot.
-- Poses and canting reach every player. The sway runs only on the shooter's PC.
+- Poses and canting reach every player. The sway, the edge blur and the quieter voices run only on your own PC.
 
 ## Compatibility
 
-- Every weapon built on Arma's weapon base classes: tested with 2,534 Workshop weapons, 9 in 10 get its handling. Their
-  attachments get the same pros and cons as Arma's.
+- Workshop weapons: tested with 2,852 – firearms on Arma's weapon bases and ones built from scratch get its handling.
+  Their attachments get the same pros and cons as Arma's.
 - Under-barrel launchers get it all; rocket launchers keep Arma's handling, lock-on included.
 - Other sway, recoil or pose mods stack with it – not recommended together.
 
@@ -102,17 +124,19 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 
 Waffenhandling für Arma Reforger Multiplayer (früher Bodycam Reforger): Die Waffe schwankt mit deiner Bewegung, schlägt
 mit Armas eigenem Rückstoß aus, wird beim langen Zielen schwer (Arm-Ausdauer, Atem anhalten mit `Shift`) und kommt
-aufgelegt oder auf dem Zweibein zur Ruhe. Anbauteile haben Vor- und Nachteile. Posen, für alle Spieler sichtbar: High
-Ready, Low Ready, Blind Fire über den Kopf und um die Ecke, Point Shooting, schräge Trageweise und Kanten – kombinierbar
-mit Lehnen. Jede Taste hat eine Tastatur- und Controller-Belegung; jeder Spieler belegt sie selbst um unter Einstellungen
-→ Steuerung → „Hands On - Keys“; dort schaltet jeder Spieler auch die optionale Deadzone ein (standardmäßig aus:
-kleine Mausbewegungen bewegen beim Zielen erst die Waffe im Bild, dann das Bild). Admins stellen im Pausemenü unter „Hands On“ alles für alle Spieler ein (Rückstoß-Preset
-Leicht / Mittel / Schwer, Mittel = Armas Rückstoß). Die Trefferabfrage bleibt Armas – die Kugeln gehen genau dahin, wo
-dein Lauf zeigt, auch auf dem Server. Mod im Spiel unter **Workshop → „Hands On“**.
+aufgelegt oder auf dem Zweibein zur Ruhe. Verletzte Arme und schweres Gepäck machen beim Zielen schneller müde. Unter
+Beschuss verschwimmen die Bildränder kurz, und Sprachchat und Funk werden leiser – Schüsse und Schritte bleiben gleich
+laut. Anbauteile haben Vor- und Nachteile. Posen, für alle Spieler sichtbar: High Ready, Low Ready, Close Ready, Blind
+Fire über den Kopf und um die Ecke (der Blick dreht mit), Point Shooting, schräge Trageweise und Kanten – kombinierbar
+mit Lehnen. Jede Taste hat eine Tastatur- und Controller-Belegung; jeder Spieler belegt sie selbst um unter
+Einstellungen → Steuerung → „Hands On - Keys“ und schaltet dort Deadzone, Rand-Unschärfe, leisere Stimmen und den
+mitdrehenden Blick ein oder aus. Admins stellen im Pausemenü unter „Hands On“ alles für alle Spieler ein
+(Rückstoß-Preset Leicht / Mittel / Schwer, Mittel = Armas Rückstoß). Die Trefferabfrage bleibt Armas – die Kugeln gehen
+genau dahin, wo dein Lauf zeigt, auch auf dem Server. Mod im Spiel unter **Workshop → „Hands On“**.
 
 ## License
 
 © 2026 VAST-ON-GIT-OPENSOURCE. The mod "Hands On" (formerly "Bodycam Reforger"), this page, its texts and images:
 **all rights reserved** – no reuploads, edits or redistribution.
 
-Not affiliated with Reissad Studio (BODYCAM) or Bohemia Interactive (Arma Reforger). Contains no BODYCAM files or content.
+Not affiliated with Bohemia Interactive (Arma Reforger).
