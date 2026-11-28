@@ -8,8 +8,9 @@ rest it. Camera, movement, menus, rocket launchers and vehicles stay Arma's.
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.0** – new: edge blur and quieter voices under
-fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner. All changes:
+as Bodycam Reforger); players download it automatically. Version **2.0.1** – new in 2.0: edge blur and quieter voices
+under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.1 makes
+the edge blur fade in without a visible edge. All changes:
 [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
