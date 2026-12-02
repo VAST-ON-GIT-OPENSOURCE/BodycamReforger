@@ -8,9 +8,9 @@ rest it. Camera, movement, menus, rocket launchers and vehicles stay Arma's.
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.3** – new in 2.0: edge blur and quieter voices
-under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.3 ends
-the edge blur the moment you die or pass out. All changes:
+as Bodycam Reforger); players download it automatically. Version **2.0.4** – new in 2.0: edge blur and quieter voices
+under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.4 keeps
+the keys working on every modded server and brings Hands On to more Workshop rifles. All changes:
 [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
@@ -119,6 +119,8 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 
 - Workshop weapons: tested with 2,852 – firearms on Arma's weapon bases and ones built from scratch get its handling.
   Their attachments get the same pros and cons as Arma's.
+- Rifles that fire from a muzzle of their own beside Arma's get it too.
+- Hands On has its own key set: a mod that replaces Arma's weapon key list can't switch its keys off.
 - Under-barrel launchers get it all; rocket launchers keep Arma's handling, lock-on included.
 - Other sway, recoil or pose mods stack with it – not recommended together.
 
