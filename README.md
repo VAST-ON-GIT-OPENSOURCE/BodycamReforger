@@ -8,9 +8,9 @@ rest it. Camera, movement, menus, rocket launchers and vehicles stay Arma's.
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.5** – new in 2.0: edge blur and quieter voices
-under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.5 tidies
-the code under the hood, gameplay stays exactly as it was. All changes:
+as Bodycam Reforger); players download it automatically. Version **2.0.6** – new in 2.0: edge blur and quieter voices
+under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.6 lets
+admins switch off each hold and canting for everyone. All changes:
 [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
@@ -105,7 +105,9 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
   weapon class. "Hands On recoil" Off = Arma's plain recoil.
 - Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
   under fire, wounded arms, carried load and more.
-- Blind fire can be switched off; every pose can be moved for everyone.
+- Each hold can be switched off on its own – canting, high ready, low ready, close ready, point shooting, canted carry
+  and blind fire – at once for everyone; the server checks it too. Every pose can be moved for everyone (one switch
+  turns all offsets off), and a slider that does nothing while what it needs is off is greyed out.
 - Saved on the server, kept after a restart, sent to every player – late joiners included. A cut-off save or an
   oversized file keeps every value it can read, and the log says what was skipped.
 
@@ -135,7 +137,8 @@ Fire über den Kopf und um die Ecke (der Blick dreht mit), Point Shooting, schr�
 mit Lehnen. Jede Taste hat eine Tastatur- und Controller-Belegung; jeder Spieler belegt sie selbst um unter
 Einstellungen → Steuerung → „Hands On - Keys“ und schaltet dort Deadzone, Rand-Unschärfe, leisere Stimmen und den
 mitdrehenden Blick ein oder aus. Admins stellen im Pausemenü unter „Hands On“ alles für alle Spieler ein
-(Rückstoß-Preset Leicht / Mittel / Schwer, Mittel = Armas Rückstoß). Die Trefferabfrage bleibt Armas – die Kugeln gehen
+(Rückstoß-Preset Leicht / Mittel / Schwer, Mittel = Armas Rückstoß) und können jede Haltung einzeln abschalten. Die
+Trefferabfrage bleibt Armas – die Kugeln gehen
 genau dahin, wo dein Lauf zeigt, auch auf dem Server. Mod im Spiel unter **Workshop → „Hands On“**.
 
 ## License
