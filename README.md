@@ -8,11 +8,11 @@ rest it. On foot your view moves softly with your body. Movement, menus, rocket 
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.8** – new in 2.0: edge blur and quieter voices
+as Bodycam Reforger); players download it automatically. Version **2.0.9** – new in 2.0: edge blur and quieter voices
 under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.6 lets
 admins switch off each hold and canting for everyone; in 2.0.7 your view moves softly with your body; 2.0.8 makes every
 slider work with a controller, keeps your own settings between games and leaves the view motion off until you turn
-it up. All changes:
+it up; 2.0.9 saves them right after each change, even if the game ends with the menu open. All changes:
 [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
@@ -98,7 +98,8 @@ trigger brings the weapon up first and holds the shot.
 Every key has a keyboard and a controller default (`RB` is the modifier). Each player rebinds everything in
 **Settings → Controls → "Hands On - Keys"** – no admin rights needed.
 
-Below the keys each player sets – with mouse or controller, kept from one game to the next:
+Below the keys each player sets – with mouse or controller, saved right after each change and kept from one game to the
+next:
 
 - **Deadzone** (off by default) – aimed through iron sights, red dots and holo sights, small mouse moves move the weapon
   in the picture and only a bigger one turns the view: up to 2° sideways and 0.6° up and down by default, both
