@@ -8,10 +8,11 @@ rest it. On foot your view moves softly with your body. Movement, menus, rocket 
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.6** – new in 2.0: edge blur and quieter voices
+as Bodycam Reforger); players download it automatically. Version **2.0.8** – new in 2.0: edge blur and quieter voices
 under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.6 lets
-admins switch off each hold and canting for everyone; in 2.0.7 your view moves softly with your body. All
-changes:
+admins switch off each hold and canting for everyone; in 2.0.7 your view moves softly with your body; 2.0.8 makes every
+slider work with a controller, keeps your own settings between games and leaves the view motion off until you turn
+it up. All changes:
 [Workshop change log](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E/changelog).
 
 ![Weapon in hand](images/hands.jpg)
@@ -63,6 +64,8 @@ changes:
   quarter of a degree).
 - Aimed, nothing of this moves your view: hold breath still makes the aim completely still. Only your own picture
   moves – aim, bullets and what others see stay the same.
+- Off by default: each player turns it up for himself (Settings → Controls → "Hands On - Keys" → "View motion on
+  foot"); admins set how strong it may be on the server.
 
 ## Attachments – pros and cons
 
@@ -95,16 +98,16 @@ trigger brings the weapon up first and holds the shot.
 Every key has a keyboard and a controller default (`RB` is the modifier). Each player rebinds everything in
 **Settings → Controls → "Hands On - Keys"** – no admin rights needed.
 
-Below the keys each player sets:
+Below the keys each player sets – with mouse or controller, kept from one game to the next:
 
 - **Deadzone** (off by default) – aimed through iron sights, red dots and holo sights, small mouse moves move the weapon
   in the picture and only a bigger one turns the view: up to 2° sideways and 0.6° up and down by default, both
   adjustable. Scopes and the hip are unchanged.
-- **Edge blur under fire** and **Voices quieter under fire** (on by default).
+- **Edge blur under fire** (on by default).
 - **Blind fire round the corner: turn the view** (on by default).
-- **View motion on foot** (100 % by default) – lower it, or 0 % for a still view.
+- **View motion on foot** (0 % = off by default) – turn it up for a view that moves with your body.
 
-Only your own view and sound change – the bullets still go where the sight points, and other players see nothing
+Only your own view changes – the bullets still go where the sight points, and other players see nothing
 different.
 
 ## Server settings – admins only
@@ -117,7 +120,8 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 - Recoil preset Light / Medium / Heavy (Medium = Arma's recoil, Light 30 % less, Heavy 30 % more), or kick and climb per
   weapon class. "Hands On recoil" Off = Arma's plain recoil.
 - Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
-  under fire, wounded arms, carried load, view motion and more.
+  under fire (the quieter voices are set only here, for everyone), wounded arms, carried load, the view motion's
+  strength and more.
 - Each hold can be switched off on its own – canting, high ready, low ready, close ready, point shooting, canted carry
   and blind fire – at once for everyone; the server checks it too. Every pose can be moved for everyone (one switch
   turns all offsets off), and a slider that does nothing while what it needs is off is greyed out.
