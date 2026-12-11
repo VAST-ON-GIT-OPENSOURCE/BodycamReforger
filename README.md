@@ -8,7 +8,8 @@ rest it. On foot your view moves softly with your body. Movement, menus, rocket 
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.0.9** – new in 2.0: edge blur and quieter voices
+as Bodycam Reforger); players download it automatically. Version **2.1.1** – new in 2.1: camera views – Vanilla, Bodycam
+on the chest or Helmetcam on the helmet, and admins can switch each camera off. New in 2.0: edge blur and quieter voices
 under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.6 lets
 admins switch off each hold and canting for everyone; in 2.0.7 your view moves softly with your body; 2.0.8 makes every
 slider work with a controller, keeps your own settings between games and leaves the view motion off until you turn
@@ -65,7 +66,18 @@ it up; 2.0.9 saves them right after each change, even if the game ends with the 
 - Aimed, nothing of this moves your view: hold breath still makes the aim completely still. Only your own picture
   moves – aim, bullets and what others see stay the same.
 - Off by default: each player turns it up for himself (Settings → Controls → "Hands On - Keys" → "View motion on
-  foot"); admins set how strong it may be on the server.
+  foot").
+
+## Camera views – Vanilla, Bodycam, Helmetcam
+
+- Each player picks his camera in Settings → Controls → "Hands On - Keys" → **Camera**: Vanilla (Arma's view, the
+  default), Bodycam on the chest or Helmetcam on the right of the helmet. There is no key for it.
+- On foot and not aiming, the picture glides softly to the camera. The Bodycam has a wide-angle lens (105°), sits just
+  under your eyes and points a little up, so the weapon sits low and you see over its sight. The Helmetcam uses Arma's
+  widest field of view. No lens effects.
+- Aiming down sights, vehicles and what other players see stay Arma's.
+- Admins switch Bodycam and Helmetcam off, each on its own: a player using it goes back to Vanilla at once, and the
+  Camera row offers only what is allowed. Switched on again, his pick is back.
 
 ## Attachments – pros and cons
 
@@ -107,6 +119,7 @@ next:
 - **Edge blur under fire** (on by default).
 - **Blind fire round the corner: turn the view** (on by default).
 - **View motion on foot** (0 % = off by default) – turn it up for a view that moves with your body.
+- **Camera** (Vanilla by default) – Bodycam or Helmetcam, if your server allows them.
 
 Only your own view changes – the bullets still go where the sight points, and other players see nothing
 different.
@@ -121,8 +134,8 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 - Recoil preset Light / Medium / Heavy (Medium = Arma's recoil, Light 30 % less, Heavy 30 % more), or kick and climb per
   weapon class. "Hands On recoil" Off = Arma's plain recoil.
 - Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
-  under fire (the quieter voices are set only here, for everyone), wounded arms, carried load, the view motion's
-  strength and more.
+  under fire (the quieter voices are set only here, for everyone), wounded arms, carried load, whether Bodycam
+  and Helmetcam are allowed and more.
 - Each hold can be switched off on its own – canting, high ready, low ready, close ready, point shooting, canted carry
   and blind fire – at once for everyone; the server checks it too. Every pose can be moved for everyone (one switch
   turns all offsets off), and a slider that does nothing while what it needs is off is greyed out.
@@ -133,8 +146,8 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 
 - Hit registration stays Arma's: bullets leave where your barrel points, also in blind fire. Tested on a dedicated
   server with two players: server and client agree on every shot.
-- Poses and canting reach every player. The sway, the edge blur, the quieter voices and the view motion run only on
-  your own PC.
+- Poses and canting reach every player. The sway, the edge blur, the quieter voices, the view motion and the camera
+  run only on your own PC.
 
 ## Compatibility
 
@@ -156,9 +169,10 @@ Anfahren und Bremsen, nach Stürzen und beim Atmen im Stand; beim Zielen bleibt 
 sichtbar: High Ready, Low Ready, Close Ready, Blind Fire über den Kopf und um die Ecke (der Blick dreht mit), Point
 Shooting, schräge Trageweise und Kanten – kombinierbar mit Lehnen. Jede Taste hat eine Tastatur- und
 Controller-Belegung; jeder Spieler belegt sie selbst um unter Einstellungen → Steuerung → „Hands On - Keys“ und schaltet
-dort Deadzone, Rand-Unschärfe, leisere Stimmen und den mitdrehenden Blick ein oder aus und stellt die Blickbewegung ein.
+dort Deadzone, Rand-Unschärfe, leisere Stimmen und den mitdrehenden Blick ein oder aus, stellt die Blickbewegung ein und
+wählt die Kamera: Vanilla, Bodycam an der Brust (Weitwinkel, die Waffe liegt tief im Bild) oder Helmetcam am Helm.
 Admins stellen im Pausemenü unter „Hands On“ alles für alle Spieler ein (Rückstoß-Preset Leicht / Mittel / Schwer,
-Mittel = Armas Rückstoß) und können jede Haltung einzeln abschalten. Die Trefferabfrage bleibt Armas – die Kugeln gehen
+Mittel = Armas Rückstoß) und können jede Haltung sowie Bodycam und Helmetcam einzeln abschalten. Die Trefferabfrage bleibt Armas – die Kugeln gehen
 genau dahin, wo dein Lauf zeigt, auch auf dem Server. Mod im Spiel unter **Workshop → „Hands On“**.
 
 ## License
