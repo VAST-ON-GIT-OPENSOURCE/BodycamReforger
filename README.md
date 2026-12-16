@@ -8,7 +8,9 @@ rest it. On foot your view moves softly with your body. Movement, menus, rocket 
 
 **[Get it on the Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/F26C9CD1DDF4D30E)** – in game:
 Workshop → search "Hands On" → subscribe. Servers list it like any other mod (mod ID `F26C9CD1DDF4D30E`, the same item
-as Bodycam Reforger); players download it automatically. Version **2.1.1** – new in 2.1: camera views – Vanilla, Bodycam
+as Bodycam Reforger); players download it automatically. Version **2.2.0** – new in 2.2: high ready across
+the chest, a much bigger deadzone with a soft edge (also from the hip), close ready on new keys, an on / off switch for
+the weapon sway in the admin settings. New in 2.1: camera views – Vanilla, Bodycam
 on the chest or Helmetcam on the helmet, and admins can switch each camera off. New in 2.0: edge blur and quieter voices
 under fire, wounded arms, carried load, the close ready pose and a view that turns along round the corner; 2.0.6 lets
 admins switch off each hold and canting for everyone; in 2.0.7 your view moves softly with your body; 2.0.8 makes every
@@ -38,7 +40,7 @@ it up; 2.0.9 saves them right after each change, even if the game ends with the 
 - Aiming uses up arm stamina: fastest standing, slower crouched, prone, rested on cover, slowest lying on a rested bipod.
   Only a bipod that really rests on something counts.
 - Under 60 % the weapon swings with your breath – less crouched, prone or rested. Off the sights your arms recover,
-  twice as fast in low, high or close ready.
+  twice as fast in high or close ready or with the weapon lowered.
 - **Hold breath** – `Shift` (controller: hold `A`) while aiming: after 0.6 s the aim stands still, as long as your arms
   allow (6 s fresh, 2.4 s tired) or until you fire.
 - **Wounded arms** tire faster and hold the breath shorter – from Arma's own arm damage, tourniquets included: an arm at
@@ -90,9 +92,8 @@ it up; 2.0.9 saves them right after each change, even if the game ends with the 
 
 | Pose | Keyboard | Controller | |
 |---|---|---|---|
-| **High ready** | `Ctrl + Mouse 5` | `RB + R3` | muzzle up in front of the chest |
-| **Low ready** | `Ctrl + Mouse 4` | `RB + L3` | Arma's own lowered weapon |
-| **Close ready** | `Ctrl + C` | `RB + D-pad right` | pulled in at the chest, muzzle down – for indoors |
+| **High ready** | `Ctrl + Mouse 5` | `RB + R3` | across the chest, muzzle up; looking far up or down it glides back to the normal hold |
+| **Close ready** | `Ctrl + Mouse 4` | `RB + L3` | pulled in at the chest, muzzle down – for indoors |
 | **Blind fire over the head** | `Ctrl + X` | `RB + Y` | lean to fire round the left or right corner |
 | **Blind fire round the corner** | `Shift + Mouse 5` | `RB + D-pad left` | across the body round the left corner; your view turns along |
 | **Point shooting** | `Ctrl + Middle mouse` | `RB + A` | canted at the hip for quick close shots |
@@ -113,9 +114,9 @@ Every key has a keyboard and a controller default (`RB` is the modifier). Each p
 Below the keys each player sets – with mouse or controller, saved right after each change and kept from one game to the
 next:
 
-- **Deadzone** (off by default) – aimed through iron sights, red dots and holo sights, small mouse moves move the weapon
-  in the picture and only a bigger one turns the view: up to 2° sideways and 0.6° up and down by default, both
-  adjustable. Scopes and the hip are unchanged.
+- **Deadzone** (off by default), one switch for aiming (iron sights, red dots, holo sights) and one for the hip – small
+  mouse moves move the weapon in the picture and only a bigger one turns the view; towards the edge the view takes over
+  smoothly. 2° sideways and 0.6° up and down by default, adjustable up to 35° and 20°. Scopes are unchanged.
 - **Edge blur under fire** (on by default).
 - **Blind fire round the corner: turn the view** (on by default).
 - **View motion on foot** (0 % = off by default) – turn it up for a view that moves with your body.
@@ -133,10 +134,11 @@ Pause menu → **Hands On**. Only admins see it (the host, `#login` or the serve
 - Every setting explains what it does and its default. 0 % switches a feature off.
 - Recoil preset Light / Medium / Heavy (Medium = Arma's recoil, Light 30 % less, Heavy 30 % more), or kick and climb per
   weapon class. "Hands On recoil" Off = Arma's plain recoil.
-- Sway, weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
+- **Weapon sway** on / off and its strength (0–200 %), the same for every player.
+- Weapon physics, posture and rest, cant angle, hold-breath time, arm fatigue, hit reaction, stress and voices
   under fire (the quieter voices are set only here, for everyone), wounded arms, carried load, whether Bodycam
   and Helmetcam are allowed and more.
-- Each hold can be switched off on its own – canting, high ready, low ready, close ready, point shooting, canted carry
+- Each hold can be switched off on its own – canting, high ready, close ready, point shooting, canted carry
   and blind fire – at once for everyone; the server checks it too. Every pose can be moved for everyone (one switch
   turns all offsets off), and a slider that does nothing while what it needs is off is greyed out.
 - Saved on the server, kept after a restart, sent to every player – late joiners included. A cut-off save or an
@@ -166,7 +168,7 @@ aufgelegt oder auf dem Zweibein zur Ruhe. Verletzte Arme und schweres Gepäck ma
 Beschuss verschwimmen die Bildränder kurz, und Sprachchat und Funk werden leiser – Schüsse und Schritte bleiben gleich
 laut. Anbauteile haben Vor- und Nachteile. Zu Fuß bewegt sich dein Blick sanft mit dem Körper – bei jedem Schritt, beim
 Anfahren und Bremsen, nach Stürzen und beim Atmen im Stand; beim Zielen bleibt er ruhig. Posen, für alle Spieler
-sichtbar: High Ready, Low Ready, Close Ready, Blind Fire über den Kopf und um die Ecke (der Blick dreht mit), Point
+sichtbar: High Ready, Close Ready, Blind Fire über den Kopf und um die Ecke (der Blick dreht mit), Point
 Shooting, schräge Trageweise und Kanten – kombinierbar mit Lehnen. Jede Taste hat eine Tastatur- und
 Controller-Belegung; jeder Spieler belegt sie selbst um unter Einstellungen → Steuerung → „Hands On - Keys“ und schaltet
 dort Deadzone, Rand-Unschärfe, leisere Stimmen und den mitdrehenden Blick ein oder aus, stellt die Blickbewegung ein und
